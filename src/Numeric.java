@@ -23,7 +23,7 @@ public class Numeric<T extends Number> {
 
     public static boolean isAbsoluteEqual(Number a, Number b) {
         double diff = Math.abs(Math.abs(a.doubleValue()) - Math.abs(b.doubleValue()));
-        return diff < 1e-9; // avoids floating-point precision errors
+        return diff < 1e-9; 
     }
 
     public T getValue() {
